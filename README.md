@@ -1,5 +1,7 @@
 # titeny-data-pipeline
 
+> **Core bisnis Titeny:** Titeny adalah platform AI yang mengubah data menjadi wawasan dan prediksi untuk dipakai kelima divisi lain: Lumbung, TitipO, Pasaree, Pawonee, dan Pedaree. [Selengkapnya](https://github.com/Coding-Skuy/Titeny-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 Pipa data **inti** divisi **Titeny (AI Insight)**, org **Coding-Skuy**. Tugasnya ingest dari **Lumbung, TitipO, Pasaree** dengan **11 event baku**.
 
 Ekosistem: [Titeny-TownHall](https://github.com/Coding-Skuy/Titeny-TownHall).

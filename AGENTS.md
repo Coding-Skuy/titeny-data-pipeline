@@ -2,6 +2,18 @@
 
 Pipeline ingest Titeny: memvalidasi dan mengirim 11 event terkunci ke `POST /api/v1/event/masuk` secara idempoten, menjalankan retry/DLQ, rekalkulasi H-1, retensi, dan arsip dingin.
 
+## Core bisnis divisi
+
+Titeny adalah platform AI yang mengubah data menjadi wawasan dan prediksi untuk dipakai kelima divisi lain: Lumbung, TitipO, Pasaree, Pawonee, dan Pedaree.
+
+Batas MVP: Data masuk dari Lumbung, TitipO, dan Pasaree lewat 11 event terkunci. Harga 12 komoditas di 8 pasar, panen 6 komoditas di 5 kabupaten, dan permintaan H+7/H+30.
+
+Data dan insight untuk Pawonee dan Pedaree termasuk core bisnis, tetapi belum masuk MVP. Penambahannya butuh event baru dengan bump versi dan masa dual-read 30 hari (KONTEKS §9).
+
+- Rujukan: [BRD 00 v1.0.1](https://github.com/Coding-Skuy/Titeny-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md) (draft).
+- Angka, kontrak, dan aturan MVP tetap mengikuti dokumen v1.0.0 di bawah.
+- Jangan membangun hal di luar batas MVP tanpa tiket yang disetujui.
+
 ## Sumber kebenaran
 
 Semua requirement bersumber dari [Titeny-TownHall](https://github.com/Coding-Skuy/Titeny-TownHall) versi beku `v1.0.0`. Dilarang menduplikasi requirement di repo kode; requirement berubah = PR di TownHall dulu.
